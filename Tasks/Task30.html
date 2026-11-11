@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registratin Form</title>
+</head>
+<body>
+    <form action="" method="post">
+        <h1>Student Registration Form</h1>
+
+        <p>Roll no: <input type="text"></p>
+        <p>Student Name: <input type="text" placeholder="First Name"> - <input type="text" placeholder="Last Name"></p>
+        <p>Date Of birth: <input type="number" placeholder="Day">- <input type="number" placeholder="Month">- <input type="number" placeholder="year"></p>
+        <p>Mobile no:  +998 - <input type="text"></p>
+        <p>Email id: <input type="text"></p>
+        <p>Password: <input type="password"></p>
+        <p>Gender: <input type="radio" name="Gender" id="Male"><label for="Male">Male</label> 
+            <input type="radio" name="Gender" id="Female"> <label for="Female">Female</label>       
+        </p>
+
+        <p>Department: <input type="checkbox" id="cse"><label for="cse">CSE</label> <input type="checkbox" id="IT"><label for="IT">IT</label> <input type="checkbox" id="ECE"><label for="ECE">ECE</label></p>
+
+        <p>Course: <select name="Course" id="course">
+            <option value="">Select current courses</option>
+            <option value="Course1">Course1</option>
+            <option value="Course1">Course1</option>
+            <option value="Course1">Course1</option>
+        </select></p>
+
+        <p>Student Photo: <input type="file"></p>
+
+        <p>City: <input type="text"></p>
+
+        <p>Address: <textarea name="address" id="address"></textarea></p>
+
+        <button type="submit">Register</button>
+
+    </form>
+</body>
+</html>
