@@ -1,0 +1,11 @@
+body {
+  font-family: Arial, sans-serif;
+}
+.menu li {
+  color: blue;
+  font-size: 22px;
+}
+.menu > li {
+  font-weight: bold;
+  color: violet;
+}

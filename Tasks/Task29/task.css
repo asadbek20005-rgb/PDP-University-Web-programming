@@ -1,0 +1,28 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+h1 {
+  font-family: Arial, sans-serif;
+  color: aquamarine;
+  font-size: 35px;
+}
+
+
+#container{
+    border: 2px solid #333;
+    border-radius: 5px;
+    padding: 20px 30px;
+    border-color: green;
+    margin: 10px auto;
+}
+
+.btn {
+    background-color: black;
+    border: none;
+    color: aliceblue;
+    padding: 20px 40px;
+    margin: 30px auto;
+}
