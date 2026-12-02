@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PDP University - Courses</title>
+
+    <style>
+       * {
+           box-sizing: border-box;
+       }
+
+       body {
+           font-family: Arial, sans-serif;
+           margin: 0;
+           padding: 30px;
+           background-color: #f5f5f5;
+           color: #18352c;
+       }
+
+
+       table {
+           width: 100%;
+           border-collapse: collapse;
+           background-color: white;
+           margin-bottom: 50px;
+       }
+
+       th,
+       td {
+           padding: 15px;
+           border: 1px solid #ddd;
+           text-align: left;
+       }
+
+       th {
+           background-color: #00aa00;
+           color: white;
+       }
+
+       tr:nth-child(even) {
+           background-color: #E2F6E2;
+       }
+
+       td:first-child {
+           font-weight: bold;
+       }
+
+       tr:hover {
+           background-color: #F8C21C;
+       }
+
+  
+       .header {
+           display: flex;
+           justify-content: space-between;
+           align-items: center;
+           background-color: white;
+           padding: 20px;
+           margin-bottom: 30px;
+       }
+
+       .logo {
+           font-size: 28px;
+           font-weight: bold;
+           color: #00aa00;
+       }
+
+       .menu {
+           display: flex;
+           gap: 25px;
+       }
+
+       .menu a {
+           text-decoration: none;
+           color: #18352c;
+           font-weight: bold;
+       }
+
+    
+       .cards {
+           display: flex;
+           flex-wrap: wrap;
+           gap: 20px;
+       }
+
+       .card {
+           background-color: white;
+           padding: 25px;
+           border-radius: 10px;
+           box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+       }
+
+       .card:nth-child(3n) {
+           border: 2px solid #00aa00;
+       }
+
+       .card h2 {
+           color: #00aa00;
+       }
+
+       .card p {
+           color: #555;
+           line-height: 1.6;
+       }
+
+      
+    </style>
+  </head>
+
+  <body>
+    <header class="header">
+      <div class="logo">PDP UNIVERSITY</div>
+
+      <nav class="menu">
+        <a href="#">Home</a>
+        <a href="#">Courses</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+      </nav>
+    </header>
+
+    <h1>Course Price Table</h1>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Course Name</th>
+          <th>Hours</th>
+          <th>Price</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr>
+          <td>HTML & CSS</td>
+          <td>40 Hours</td>
+          <td>$100</td>
+        </tr>
+
+        <tr>
+          <td>JavaScript</td>
+          <td>60 Hours</td>
+          <td>$150</td>
+        </tr>
+
+        <tr>
+          <td>Python</td>
+          <td>50 Hours</td>
+          <td>$130</td>
+        </tr>
+
+        <tr>
+          <td>C#</td>
+          <td>70 Hours</td>
+          <td>$180</td>
+        </tr>
+
+        <tr>
+          <td>ASP.NET Core</td>
+          <td>80 Hours</td>
+          <td>$200</td>
+        </tr>
+
+        <tr>
+          <td>SQL & Database</td>
+          <td>45 Hours</td>
+          <td>$120</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h1>Our Courses</h1>
+
+    <section class="cards">
+      <div class="card">
+        <h2>HTML & CSS</h2>
+        <p>Learn website structure and styling.</p>
+        <p>Duration: 40 Hours</p>
+        <p>Price: $100</p>
+      </div>
+
+      <div class="card">
+        <h2>JavaScript</h2>
+        <p>Learn programming for interactive websites.</p>
+        <p>Duration: 60 Hours</p>
+        <p>Price: $150</p>
+      </div>
+
+      <div class="card">
+        <h2>Python</h2>
+        <p>Learn programming with Python.</p>
+        <p>Duration: 50 Hours</p>
+        <p>Price: $130</p>
+      </div>
+
+      <div class="card">
+        <h2>C#</h2>
+        <p>Learn object-oriented programming.</p>
+        <p>Duration: 70 Hours</p>
+        <p>Price: $180</p>
+      </div>
+
+      <div class="card">
+        <h2>ASP.NET Core</h2>
+        <p>Learn backend web development.</p>
+        <p>Duration: 80 Hours</p>
+        <p>Price: $200</p>
+      </div>
+
+      <div class="card">
+        <h2>SQL & Database</h2>
+        <p>Learn database management and SQL.</p>
+        <p>Duration: 45 Hours</p>
+        <p>Price: $120</p>
+      </div>
+    </section>
+  </body>
+</html>

@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="box-style.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="container">
+      <div class="box-top">
+        <div class="box color1">HTML</div>
+        <div class="box color2">CSS</div>
+        <div class="box color3">Flex</div>
+      </div>
+
+      <div class="box-bottom">
+        <div class="box color4">Grid</div>
+        <div class="box color5">JS</div>
+        <div class="box color6">React</div>
+      </div>
+    </div>
+  </body>
+</html>
+
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: boder-box;
+  }
+  .container {
+  }
+
+  .container .box-top {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+  }
+
+
+    .container .box-bottom {
+    display: flex;
+    gap: 30px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+  }
+  .box {
+    width: 190px;
+    height: 190px;
+    color: rgb(0, 0, 0);
+  }
+  .color1 {
+    background-color: lightgreen;
+  }
+  .color2 {
+    background-color: rgb(255, 0, 0);
+  }
+  .color3 {
+    background-color: rgb(13, 0, 255);
+  }
+  .color4 {
+    background-color: rgb(241, 255, 44);
+  }
+  .color5 {
+    background-color: rgb(0, 245, 8);
+  }
+  .color6 {
+    background-color: rgb(247, 187, 23);
+  }
+</style>

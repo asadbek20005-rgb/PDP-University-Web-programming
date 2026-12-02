@@ -1,0 +1,6 @@
+h1::before {
+  content: "ABC";
+  height: 2em;
+  width: 100%;
+  color: red;
+}
